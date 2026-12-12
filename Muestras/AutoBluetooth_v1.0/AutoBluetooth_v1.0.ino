@@ -47,19 +47,19 @@ void backward()
 void left()
 {
   setupVel(125);
-  digitalWrite(MOTORA_1, 1);
-  digitalWrite(MOTORA_2, 0);
-  digitalWrite(MOTORB_1, 0);
-  digitalWrite(MOTORB_2, 1);
+  digitalWrite(MOTORA_1, 0);
+  digitalWrite(MOTORA_2, 1);
+  digitalWrite(MOTORB_1, 1);
+  digitalWrite(MOTORB_2, 0);
 }
 
 void right()
 { 
   setupVel(125);
-  digitalWrite(MOTORA_1, 0);
-  digitalWrite(MOTORA_2, 1);
-  digitalWrite(MOTORB_1, 1);
-  digitalWrite(MOTORB_2, 0);
+  digitalWrite(MOTORA_1, 1);
+  digitalWrite(MOTORA_2, 0);
+  digitalWrite(MOTORB_1, 0);
+  digitalWrite(MOTORB_2, 1);
 }
 
 void stop()
